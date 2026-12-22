@@ -2,10 +2,10 @@ pipeline{
 agent any
 
 parameters{
-string(name: 'FILENAME' , default: 'test.txt')
-string(name: 'CONTENT' , default: 'Hi Terraform')
-
-stages
+string(name: 'FILENAME' , defaultValue: 'test.txt')
+string(name: 'CONTENT' , defaultValue: 'Hi Terraform')
+}
+stages{
 stage ('Terraform') {
 steps{
 sh 'terraform init'
