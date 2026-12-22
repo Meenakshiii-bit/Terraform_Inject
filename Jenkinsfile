@@ -9,7 +9,7 @@ stages{
 stage ('Terraform') {
 steps{
 sh 'terraform init'
-sh 'terraform apply -auto-approve -var="filename=$(FILENAME)" -var="content=$(CONTENT)"'
+sh 'terraform apply -auto-approve -var="filename=${FILENAME}" -var="content=${CONTENT}"'
 }
 }
 }
